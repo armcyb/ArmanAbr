@@ -9,7 +9,7 @@
 **Team Armenia** - ECSC 2026 · Bochum, Oct 12-16
 
 
-[![Blog](https://img.shields.io/badge/Blog-armanabr.github.io-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://armanabr.github.io/)
+[![Blog](https://img.shields.io/badge/Blog-armcyb.github.io-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://armcyb.github.io/)
 [![HackTheBox](https://img.shields.io/badge/HackTheBox-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)](https://app.hackthebox.com/users/1934320)
 [![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/armcyb)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/armabrahamyan)
@@ -25,7 +25,7 @@
 
 ## About
 
-16-year-old offensive security student from Yerevan, Armenia. Two internships behind me - one in offensive security at Hexens, one in software engineering - plus 40+ machines and 130+ challenges on HackTheBox (Pro Hacker rank, level 65+ Master) and a public notebook of writeups at [armanabr.github.io](https://armanabr.github.io/).
+16-year-old offensive security student from Yerevan, Armenia. Two internships behind me - one in offensive security at Hexens, one in software engineering - plus 40+ machines and 130+ challenges on HackTheBox (Pro Hacker rank, level 65+ Master) and a public notebook of writeups at [armcyb.github.io](https://armcyb.github.io/).
 
 I break things on purpose, then write down exactly how, so the next person doesn't have to guess.
 
@@ -77,14 +77,14 @@ Knowing how applications get built is half of knowing how they break.
 
 | Project | What it does |
 |---|---|
-| **[AD-Path-Finder](https://github.com/ArmanAbr/AD-Path-Finder)** | A "mini-BloodHound" - maps Active Directory attack paths from collected domain data. Python. |
-| **[SSTI-Exploiter](https://github.com/ArmanAbr/SSTI-Exploiter)** | Server-side template injection detection and exploitation toolkit. Python. |
-| **[Sentinel](https://github.com/ArmanAbr/Sentinel)** | Autonomous privilege-escalation agent. Python. |
-| **[AD-Enum-Toolkit](https://github.com/ArmanAbr/AD-Enum-Toolkit)** | PowerShell and Python scripts for Active Directory enumeration and attack-path mapping. |
-| **[Pentest-Automation](https://github.com/ArmanAbr/Pentest-Automation)** | Bash and Python scripts automating scan parsing, subdomain and directory enumeration, and reporting. |
-| **[CTF-Cheatsheets](https://github.com/ArmanAbr/CTF-Cheatsheets)** | Offensive security techniques, commands and one-liners, kept in the shape I use them. |
+| **[AD-Path-Finder](https://github.com/armcyb/AD-Path-Finder)** | A "mini-BloodHound" - maps Active Directory attack paths from collected domain data. Python. |
+| **[SSTI-Exploiter](https://github.com/armcyb/SSTI-Exploiter)** | Server-side template injection detection and exploitation toolkit. Python. |
+| **[Sentinel](https://github.com/armcyb/Sentinel)** | Autonomous privilege-escalation agent. Python. |
+| **[AD-Enum-Toolkit](https://github.com/armcyb/AD-Enum-Toolkit)** | PowerShell and Python scripts for Active Directory enumeration and attack-path mapping. |
+| **[Pentest-Automation](https://github.com/armcyb/Pentest-Automation)** | Bash and Python scripts automating scan parsing, subdomain and directory enumeration, and reporting. |
+| **[CTF-Cheatsheets](https://github.com/armcyb/CTF-Cheatsheets)** | Offensive security techniques, commands and one-liners, kept in the shape I use them. |
 
-### [armanabr.github.io](https://armanabr.github.io/) - writeups
+### [armcyb.github.io](https://armcyb.github.io/) - writeups
 
 My public notebook: full attack chains on retired Linux and Windows boxes, HTB Sherlock DFIR scenarios, and the enumeration and privilege-escalation cheatsheets I actually use.
 
@@ -105,4 +105,4 @@ My public notebook: full attack chains on retired Linux and Windows boxes, HTB S
 - Rooting HackTheBox Windows and Linux machines
 - Building an Active Directory home lab
 - Working toward HTB CPTS
-- Writing it all up at [armanabr.github.io](https://armanabr.github.io/)
+- Writing it all up at [armcyb.github.io](https://armcyb.github.io/)
