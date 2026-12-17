@@ -2,9 +2,9 @@
 
 # Arman Abrahamyan
 
-**Offensive Security Student · Yerevan, Armenia**
+**Cybersecurity · Security Operations · Penetration Testing · Yerevan, Armenia**
 
-**2nd of 209** - Students National Cyber Challenge 2026 (prequalification) · 10/10 flags · 3 first bloods
+**2nd of 209, 1st among juniors** - Students National Cyber Challenge 2026 (prequalification) · 10/10 flags · 3 first bloods
 
 **Team Armenia** - ECSC 2026 · Bochum, Oct 12-16
 
@@ -25,17 +25,17 @@
 
 ## About
 
-16-year-old offensive security student from Yerevan, Armenia. Two internships behind me - one in offensive security at Hexens, one in software engineering - plus 40+ machines and 130+ challenges on HackTheBox (Pro Hacker rank, level 65+ Master) and a public notebook of writeups at [armcyb.github.io](https://armcyb.github.io/).
+16-year-old cybersecurity student from Yerevan, Armenia. Two internships behind me - 14 months of hands-on security training at Hexens and one in software engineering - plus 40+ machines and 130+ challenges on HackTheBox (Pro Hacker rank, level 65+ Master) and a public notebook of writeups at [armcyb.github.io](https://armcyb.github.io/).
 
 I break things on purpose, then write down exactly how, so the next person doesn't have to guess.
 
-Focused on Active Directory attack paths, web exploitation and privilege escalation. Looking for offensive security internships or part-time work.
+I work on both sides: security log analysis, network traffic investigation and digital forensics on defense, and Active Directory attack paths, web exploitation and privilege escalation on offense. Currently building **S3**, an AI-powered SOC analysis platform.
 
 ---
 
 ## Competitions
 
-- **2nd of 209 - Students National Cyber Challenge 2026 (prequalification)**
+- **2nd of 209 and 1st among juniors - Students National Cyber Challenge 2026 (prequalification)**
 *Hosted by ISAA on Hack The Box · Jeopardy format, individual · 10 scenarios across 7 categories · single 13-hour session*
 
 10/10 flags, 6575 points. The top three all cleared every scenario on equal points, so placement came down to time. 3 first bloods.
@@ -45,6 +45,7 @@ Categories: Web, Reversing, Pwn, Forensics, AI/ML, Crypto, OSINT.
 Run under a strict human-only policy - no AI assistants, copilots or automated agents permitted, with solves revocable on violation.
 
 - **ECSC 2026** (European Cybersecurity Challenge) - Bochum, Germany, Oct 12-16 · represented Armenia with Team Armenia
+Solved Jeopardy challenges and exploited opposing teams' services during Attack & Defense. Used Suricata and Shovel to investigate attacks, monitored service availability and patched our team's services.
 
 ---
 
@@ -75,6 +76,12 @@ Knowing how applications get built is half of knowing how they break.
 
 ## Projects
 
+### S3 - AI-driven SOC platform *(solo, in development)*
+
+An on-premises SOC platform for air-gapped networks. It normalizes security events to OCSF and applies 120+ Sigma rules mapped to MITRE ATT&CK. Local LLM agents investigate alerts and cite supporting events, and deterministic checks verify each verdict against stored events before it is accepted. Design goals: fewer false positives, resistance to prompt injection through log data, and human approval for high-impact response actions.
+
+*Stack: Python · ClickHouse · PostgreSQL · NATS · OPA · Vector · Docker*
+
 | Project | What it does |
 |---|---|
 | **[AD-Path-Finder](https://github.com/armcyb/AD-Path-Finder)** | A "mini-BloodHound" - maps Active Directory attack paths from collected domain data. Python. |
@@ -94,6 +101,12 @@ My public notebook: full attack chains on retired Linux and Windows boxes, HTB S
 
 **Languages** - Python · Bash · PowerShell · SQL · VB.NET
 
+**Defensive** - Splunk · Elastic · Suricata · Sysmon · Windows Event Logs · Volatility · Wireshark · tcpdump
+
+**Frameworks** - MITRE ATT&CK · Cyber Kill Chain · NIST · ISO 27001 · GDPR
+
+**Reverse engineering** - Ghidra · Binary Ninja · IDA
+
 **Offensive** - Burp Suite · BloodHound · Nmap · Metasploit · Wireshark · CrackMapExec · Evil-WinRM · smbclient
 
 **Platforms** - Linux · Windows · Active Directory · Kali
@@ -102,7 +115,8 @@ My public notebook: full attack chains on retired Linux and Windows boxes, HTB S
 
 ## Currently
 
-- Rooting HackTheBox Windows and Linux machines
+- Building S3, an AI-driven SOC platform
+- Investigating HTB Sherlocks (DFIR) and rooting Windows and Linux machines
 - Building an Active Directory home lab
 - Working toward HTB CPTS
 - Writing it all up at [armcyb.github.io](https://armcyb.github.io/)
